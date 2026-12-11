@@ -1,0 +1,20 @@
+{
+  "name": "policy-maker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Astropods writer agent: turns a sentinel policy finding into an automation document for approval.",
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@astropods/adapter-core": "^0.16.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.9",
+    "typescript": "^5.9.3"
+  }
+}
