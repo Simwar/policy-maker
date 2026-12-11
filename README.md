@@ -52,7 +52,7 @@ The room retries the task once, then blocks it with that reason.
 bun install
 bun test
 bun run typecheck
-docker build -t registry.localhost/simon/policy-maker:dev .
+docker build -t registry.localhost/<account>/policy-maker:dev .
 ```
 
 Keep `src/vocabulary.ts` in step with astro-server's registry when it changes;
